@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Paciente - ALMÉA</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .paciente-wrapper {
+      padding: 50px 20px;
+      text-align: center;
+      min-height: 80vh;
+    }
+
+    .paciente-wrapper h1 {
+      font-family: "Momo", sans-serif;
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .paciente-wrapper p {
+      font-family: "Inter", sans-serif;
+      font-size: 18px;
+      color: #555;
+    }
+
+    .paciente-wrapper .acciones {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .paciente-wrapper .acciones button {
+      padding: 12px 28px;
+      font-family: "Inter", sans-serif;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1px solid #000;
+      background: #000;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .paciente-wrapper .acciones button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="logo">ALMÉA</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="Login.html">Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="paciente-wrapper">
+    <h1>Bienvenido, Paciente</h1>
+    <p>Esta es tu interfaz de paciente. Desde aquí podrás consultar tu información, tu progreso y comunicarte con tu nutriólogo o entrenador.</p>
+
+    <div class="acciones">
+      <button>Ver progreso</button>
+      <button>Contactar nutriólogo</button>
+      <button>Contactar entrenador</button>
+    </div>
+  </div>
+
+  <script src="js/data/disponibilidad.js"></script>
+<script src="js/data/citas.js"></script>
+<script src="js/perfiles/paciente.js"></script>
+
+</body>
+</html>

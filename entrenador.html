@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Entrenador - ALMÉA</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .entrenador-wrapper {
+      padding: 50px 20px;
+      text-align: center;
+      min-height: 80vh;
+    }
+
+    .entrenador-wrapper h1 {
+      font-family: "Momo", sans-serif;
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .entrenador-wrapper p {
+      font-family: "Inter", sans-serif;
+      font-size: 18px;
+      color: #555;
+    }
+
+    .entrenador-wrapper .acciones {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .entrenador-wrapper .acciones button {
+      padding: 12px 28px;
+      font-family: "Inter", sans-serif;
+      font-size: 14px;
+      border-radius: 999px;
+      border: 1px solid #000;
+      background: #000;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .entrenador-wrapper .acciones button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="logo">ALMÉA</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="login.html">Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="entrenador-wrapper">
+    <h1>Bienvenido, Entrenador</h1>
+    <p>Esta es tu interfaz de entrenador. Aquí podrás crear rutinas, seguir el progreso de tus pacientes y comunicarte con ellos.</p>
+
+    <div class="acciones">
+      <button>Ver rutinas</button>
+      <button>Crear rutina</button>
+      <button>Enviar mensajes</button>
+    </div>
+  </div>
+  
+  <script src="js/data/citas.js"></script>
+  <script src="js/perfiles/entrenador.js"></script>
+
+</body>
+</html>
